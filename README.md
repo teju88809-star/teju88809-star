@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**teju88809-star/teju88809-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm a Data Science Student
 
-Here are some ideas to get you started:
+🎓 B.Tech Data Science | Graduation: 2028  
+📊 Aspiring Data Analyst  
+🌱 Learning data analysis, visualization and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+- **Programming:** Python
+- **Data Analysis:** Pandas, Exploratory Data Analysis (EDA)
+- **Tools:** Microsoft Excel, Power BI
+- **Database:** SQL
+- **Visualization:** Matplotlib, Seaborn
+
+## 📂 Projects
+
+- Iris Dataset – Exploratory Data Analysis
+- Cars4U Dataset – Exploratory Data Analysis
+- Superstore – Sales Analysis
+- Titanic Dataset – Excel Analysis
+- Sales Dashboard – Power BI
+
+## 📜 Certifications
+
+- Python Certificate
+- Exploratory Data Analysis Certificate
+- Google Skill Badges
+
+## 🎯 Career Goal
+
+Aspiring Data Analyst interested in transforming raw data into meaningful insights through analysis and visualization.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/teju88809-star
+
